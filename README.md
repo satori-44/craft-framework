@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/satori-44/craft-framework/master/.github/banner.jpg" alt="craft-framework banner" width="100%" />
+</p>
+
 <div align="center">
 
 # 🏗️ CRAFT Framework
